@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-porcelain: #F8F8F6;
+  --color-linen: #EFEFE9;
+  --color-obsidian: #0B0E11;
+  --color-carbon: #0D1114;
+  --color-slate-ink: #475159;
+  --color-emerald-studio: #136F52;
+  --color-emerald-deep: #0E563F;
+  --color-brass: #C8923A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-porcelain);
+    color: var(--color-carbon);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-emerald-studio);
+    outline-offset: 3px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hairline-rule {
+  border-color: rgba(13, 17, 20, 0.11);
+}
+
+.hairline-rule-dark {
+  border-color: rgba(248, 248, 246, 0.13);
+}
+
+.architectural-blueprint-bg {
+  background-image:
+    linear-gradient(to right, rgba(19, 111, 82, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(19, 111, 82, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.architectural-blueprint-dark {
+  background-image:
+    linear-gradient(to right, rgba(200, 146, 58, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(200, 146, 58, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

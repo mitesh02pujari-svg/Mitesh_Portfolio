@@ -1,33 +1,20 @@
-# Mitesh Pujari — Personal Portfolio
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-A full-stack personal portfolio website showcasing my projects, education, skills, and experience.
+# Run and deploy your AI Studio app
 
-## 🚀 Live Portfolio
+This contains everything you need to run your app locally.
 
-https://mitesh-portfolio-tau.vercel.app
+View your app in AI Studio: https://ai.studio/apps/9e924b5f-28c6-4444-81ab-547a32fa2484
 
-## 🛠️ Tech Stack
+## Run Locally
 
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- Express.js
-- PostgreSQL
-- Supabase
+**Prerequisites:**  Node.js
 
-## 📌 Featured Projects
 
-- **Scan & Dine** — QR-based café and restaurant ordering platform
-- **CampusFlow** — Campus management platform
-- **ORCA** — Marine intelligence and safety platform concept
-
-## 📬 Contact
-
-- Email: mitesh.pujari@nmiet.edu.in
-- LinkedIn: https://www.linkedin.com/in/mitesh-pujari-132631385
-- GitHub: https://github.com/mitesh02pujari-svg
-
-## 📄 About
-
-Built as a personal portfolio project to showcase my technical work, academic journey, and practical development experience.
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

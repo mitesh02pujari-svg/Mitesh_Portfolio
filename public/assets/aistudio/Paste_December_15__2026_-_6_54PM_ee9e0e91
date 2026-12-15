@@ -1,0 +1,1157 @@
+# MASTER PROMPT: BUILD A CINEMATIC, INTERACTIVE PERSONAL PORTFOLIO FROM SCRATCH
+
+Act as a senior creative developer, award-winning UI/UX designer, frontend architect, motion designer, and GSAP animation specialist.
+
+Your task is to CREATE A COMPLETELY NEW PERSONAL PORTFOLIO WEBSITE FROM SCRATCH for Mitesh Pujari.
+
+This is not a redesign of my existing portfolio.
+
+Do not reuse the previous portfolio's layout, styling, colour combinations, visual theme, animations, AI characters, or generated graphics.
+
+Build an entirely new, premium, cinematic, visually immersive portfolio that tells my engineering and development journey through an interactive digital workspace.
+
+The website should feel like a combination of:
+- A premium architectural experience.
+- A modern engineering workspace.
+- An interactive product exhibition.
+- A creative developer's digital identity.
+- A cinematic storytelling website.
+
+The visitor should feel like they are entering and exploring my professional world rather than browsing a conventional portfolio template.
+
+---
+
+# PART 1 — MY PERSONAL INFORMATION
+
+Use the following information as the source of truth.
+
+## Personal identity
+
+Name: Mitesh Pujari
+
+Professional identity:
+- Electronics and Computer Engineering Student.
+- Aspiring Software Developer.
+- Full-Stack Development Enthusiast.
+- Technology and Problem-Solving Enthusiast.
+
+College: Nutan Maharashtra Institute of Engineering and Technology (NMIET).
+
+Degree: B.Tech in Electronics and Computer Engineering (ECE).
+
+Current academic status: Second Year, Fourth Semester.
+
+## Professional introduction
+
+I am an Electronics and Computer Engineering student passionate about problem-solving, software development, and building practical technology-driven solutions for real-world problems.
+
+I enjoy exploring challenging problems, understanding how systems work, and transforming ideas into useful applications.
+
+My development experience includes working on full-stack web applications, AI-powered projects, automation-based solutions, campus-oriented platforms, and other practical software projects.
+
+Beyond software development, I am particularly interested in semiconductor technology, electronics, hardware-oriented projects, and understanding the relationship between hardware and software.
+
+I continuously work on improving my programming abilities, technical knowledge, logical thinking, and engineering skills.
+
+My long-term goal is to become a capable engineer who can combine software, electronics, and emerging technologies to solve meaningful real-world problems.
+
+## My interests
+
+1. Problem-solving and logical thinking.
+2. Full-stack development.
+3. Software engineering.
+4. Data structures and algorithms.
+5. Artificial intelligence and automation.
+6. Semiconductor technology.
+7. Electronics and hardware projects.
+8. Real-world engineering problems.
+9. Emerging technologies.
+10. Continuous technical learning.
+
+Do not describe me as an expert in technologies or domains where I have only beginner-level knowledge.
+
+---
+
+# PART 2 — EDUCATION AND ACADEMIC RECORD
+
+Display my academic information accurately.
+
+## Current education
+
+Nutan Maharashtra Institute of Engineering and Technology (NMIET).
+
+B.Tech — Electronics and Computer Engineering.
+
+Current status: Second Year, Fourth Semester.
+
+## Academic achievements
+
+SSC — Maharashtra State Board:
+94%
+
+HSC — Maharashtra State Board:
+78%
+
+First Year Engineering:
+9.61 CGPA / 10
+
+Use these figures accurately.
+
+Design this section as an academic achievement archive rather than ordinary educational cards.
+
+Suggested visual presentation:
+- Large editorial numerical typography.
+- Animated academic records.
+- A vertical educational timeline.
+- Progressive number counters.
+- Document-inspired visual elements.
+- Subtle technical illustrations.
+
+Do not invent passing years, individual semester results, university ranks, or additional academic achievements.
+
+---
+
+# PART 3 — INTERNSHIP AND EXPERIENCE
+
+## Thiranex
+
+Position: Full Stack Development Intern.
+
+Company: Thiranex.
+
+Include this internship as my professional experience.
+
+Create a visually impressive professional timeline.
+
+Display:
+- Company name.
+- Internship position.
+- Actual dates, when supplied.
+- Verified responsibilities.
+- Technologies used, when verified.
+- Work and practical learning experience.
+
+IMPORTANT:
+
+I have not supplied the exact internship dates or complete responsibilities in this prompt.
+
+Do not invent them.
+
+If the information is missing, create a clean placeholder that I can edit later, or inspect any supplied internship documents.
+
+Make the experience section easy to update.
+
+---
+
+# PART 4 — COMPLETE PROJECT PORTFOLIO
+
+My projects are the MOST IMPORTANT part of this website.
+
+Create a premium interactive project exhibition rather than ordinary three-column project cards.
+
+I will upload screenshots and images for:
+- MP logo.
+- Scan & Dine.
+- CampusPulse.
+- TaskSync.
+- E-Commerce Website.
+- Other available projects.
+
+Use these uploaded assets wherever applicable.
+
+If an image for a particular project is not supplied, use a relevant professional technology or product image as a temporary visual fallback.
+
+Never present a generic stock image as an actual screenshot of my application.
+
+Never fabricate an application interface or claim that a visual represents a real feature.
+
+If a real screenshot is missing, clearly keep the visual illustrative or use a clean project-specific placeholder.
+
+## PROJECT 01 — SCAN & DINE
+
+GitHub repository:
+https://github.com/mitesh02pujari-svg/Scan-Dine
+
+Visibility: Private.
+
+Project category: Full-stack web application.
+
+Description:
+
+Scan & Dine is a digital restaurant ordering platform designed to improve the restaurant dining experience through QR-based ordering and restaurant management functionality.
+
+Known capabilities and project components:
+- QR-based table ordering.
+- Digital restaurant menu.
+- Cart and ordering experience.
+- Restaurant registration.
+- Restaurant owner management portal.
+- Order management and tracking.
+- Customer and restaurant workflows.
+
+Known technologies from project work:
+- TypeScript.
+- React-based frontend.
+- Node.js.
+- Express.js.
+- Supabase.
+
+Present this project as a major featured project.
+
+Visual direction:
+- Use my uploaded Scan & Dine screenshots.
+- Show a large desktop application preview.
+- Show a mobile ordering interface if an actual screenshot is supplied.
+- Use image mask transitions.
+- Reveal project details as the visitor scrolls.
+- Include technology labels.
+- Include a project overview.
+
+GitHub is private, so do not display a misleading public repository link. Allow me to add an accessible demo or authorized repository link later.
+
+## PROJECT 02 — CAMPUSPULSE
+
+GitHub repository:
+https://github.com/mitesh02pujari-svg/Vibe-Coding-Hackethon
+
+Project name: CampusPulse.
+
+Project category: Intelligent campus attendance and academic planning platform.
+
+Description:
+
+CampusPulse helps college students monitor attendance, predict attendance outcomes, identify academic risks, and receive actionable recommendations.
+
+Known features:
+- Smart Attendance Engine.
+- Attendance tracking.
+- Attendance outcome prediction.
+- Academic risk identification.
+- Actionable attendance recommendations.
+- Weekly planner.
+- Subject-wise attendance history.
+- What-If attendance simulator.
+- Academic insights.
+- Local data persistence.
+- Reset-to-demo-data functionality.
+
+Known implementation:
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Google Gemini API integration where applicable.
+
+Project context:
+Developed as part of the Vibe Coding Hackathon on PromptWars Hack2Skills, organized by college students.
+
+Present this as a featured project.
+
+Visual direction:
+- Use my uploaded CampusPulse screenshots.
+- Create a large interactive dashboard showcase.
+- Reveal attendance visualizations and subject-level views.
+- Use scroll-controlled screenshot transitions.
+- Include the GitHub link.
+
+Repository link:
+https://github.com/mitesh02pujari-svg/Vibe-Coding-Hackethon
+
+## PROJECT 03 — TASKSYNC
+
+GitHub repository:
+https://github.com/mitesh02pujari-svg/TaskSync
+
+Visibility: Public.
+
+Language: JavaScript.
+
+Description:
+
+TaskSync is one of my web development projects.
+
+Use the actual repository information and supplied screenshots to determine its exact functionality.
+
+Do not invent features, technology stacks, integrations, or user statistics.
+
+Visual direction:
+- Use my uploaded TaskSync project image.
+- Present a large interface preview.
+- Add a scroll-triggered image reveal.
+- Include an accurate project description.
+- Add a functional GitHub button.
+
+GitHub:
+https://github.com/mitesh02pujari-svg/TaskSync
+
+## PROJECT 04 — E-COMMERCE WEBSITE
+
+GitHub repository:
+https://github.com/mitesh02pujari-svg/E-Commerce-Website
+
+Visibility: Public.
+
+Language: TypeScript.
+
+Description:
+
+An e-commerce website project developed as part of my practical development work.
+
+Use the actual project files and uploaded screenshots to understand its functionality.
+
+Do not invent payment integrations, authentication systems, order processing, or advanced features unless they are verified.
+
+Visual direction:
+- Large storefront screenshot.
+- Product interface presentation.
+- Full-width image reveal.
+- Project details and verified technologies.
+- GitHub link.
+
+Repository:
+https://github.com/mitesh02pujari-svg/E-Commerce-Website
+
+## PROJECT 05 — SMARTSPLIT
+
+GitHub repository:
+https://github.com/mitesh02pujari-svg/SmartSplit-Project
+
+Visibility: Public.
+
+Language: TypeScript.
+
+Description:
+
+SmartSplit is one of my software development projects.
+
+Inspect the supplied repository information and screenshots to determine its actual purpose and functionality.
+
+Do not assume or fabricate expense-management features solely from its name.
+
+Visual direction:
+- Project-specific showcase.
+- Large screenshot.
+- Scroll-controlled reveal.
+- Technical overview.
+- GitHub link.
+
+Repository:
+https://github.com/mitesh02pujari-svg/SmartSplit-Project
+
+## PROJECT 06 — BUY OR WAIT
+
+GitHub repository:
+https://github.com/mitesh02pujari-svg/Buy-or-Wait
+
+Visibility: Public.
+
+Language: Python.
+
+Project identity: My First Decision Making Agent.
+
+Description:
+
+A Python-based project associated with my exploration of decision-making agents.
+
+Inspect the repository for its actual implementation, workflow, and technologies.
+
+Visual direction:
+- AI and decision-making-inspired editorial presentation.
+- Relevant project imagery.
+- Actual implementation screenshots if supplied.
+- GitHub link.
+
+Repository:
+https://github.com/mitesh02pujari-svg/Buy-or-Wait
+
+## PROJECT 07 — GHOST DATA STILL EXISTS
+
+GitHub repository:
+https://github.com/mitesh02pujari-svg/Orchestration-Ghost-Data-Still-Exists
+
+Visibility: Public.
+
+Language: Python.
+
+Project context:
+
+HackerRank Orchestrate October 2026 challenge.
+
+Challenge: Ghost Data Still Exists.
+
+Description:
+
+A Python-based orchestration and evidence-processing challenge focused on identifying, evaluating, and handling data-related evidence across different remediation and verification stages.
+
+Known implementation details:
+- Python standard library.
+- Evidence processing.
+- Finding, remediation, and verification phases.
+- COMPLETE, INCOMPLETE and NOT_APPLICABLE statuses.
+- CSV output validation.
+- Automated test coverage.
+- Temporal evidence handling.
+- Account-specific evidence mapping.
+
+Known testing milestones:
+- 518 evaluation cases.
+- 94 evidence files.
+- 57 tests passed through the completed Stage 2–8 suite.
+
+Present this as a technical problem-solving project.
+
+Visual direction:
+- Data architecture illustration.
+- Evidence-processing workflow.
+- Python implementation details.
+- Technical challenge presentation.
+- Actual screenshots or diagrams where available.
+
+Do not expose fabricated performance statistics.
+
+Repository:
+https://github.com/mitesh02pujari-svg/Orchestration-Ghost-Data-Still-Exists
+
+## PROJECT 08 — CAMPUSFLOW
+
+GitHub repository:
+https://github.com/mitesh02pujari-svg/CampusFlow
+
+Visibility: Private.
+
+Language: TypeScript.
+
+Project context:
+
+College mini project.
+
+Use the supplied project files and screenshots to determine its actual functionality.
+
+Do not invent features or technical details.
+
+Present it in the additional projects gallery.
+
+## PROJECT 09 — COLLEGE DSA MINI PROJECT
+
+GitHub profile:
+https://github.com/mitesh02pujari-svg
+
+Repository display name: Collage DSA Mini Project.
+
+Visibility: Public.
+
+Language: TypeScript.
+
+The exact repository URL and detailed project description have not yet been confirmed.
+
+Keep this project editable and do not generate a guessed repository link.
+
+## ADDITIONAL PROJECT — ORCA MARINE INTELLIGENCE
+
+ORCA Marine Intelligence is another project previously included in my project showcase.
+
+Use the supplied ORCA logo and any project assets I provide.
+
+The available visual identity relates to marine intelligence, satellite information, and fishing-zone-related concepts.
+
+Verify actual project features before writing detailed claims.
+
+Do not invent a GitHub repository link.
+
+---
+
+# PART 5 — GITHUB PROFILE AND SOCIAL LINKS
+
+GitHub username:
+mitesh02pujari-svg
+
+GitHub profile:
+https://github.com/mitesh02pujari-svg
+
+LinkedIn:
+https://www.linkedin.com/in/mitesh-pujari-132631385
+
+Email:
+mitesh.pujari@nmiet.edu.in
+
+Create real clickable social links.
+
+Use clean, recognizable SVG icons for:
+- GitHub.
+- LinkedIn.
+- Email.
+
+The icons must open the correct destinations.
+
+Use:
+- mailto:mitesh.pujari@nmiet.edu.in
+- https://www.linkedin.com/in/mitesh-pujari-132631385
+- https://github.com/mitesh02pujari-svg
+
+Use accessible labels and appropriate new-tab behavior for external links.
+
+Do not invent social media accounts.
+
+---
+
+# PART 6 — SKILLS AND TECHNICAL INTERESTS
+
+Use technologies that are supported by my previous project work.
+
+## Programming languages
+- Python.
+- JavaScript.
+- TypeScript.
+
+## Frontend development
+- HTML.
+- CSS.
+- React.
+- Vite.
+- Tailwind CSS.
+
+## Backend development
+- Node.js.
+- Express.js.
+- REST API integration.
+
+## Database and services
+- Supabase.
+- PostgreSQL.
+- Authentication.
+- Row Level Security.
+
+## Development tools
+- Git.
+- GitHub.
+- Vercel.
+- Render.
+- Google AI Studio.
+- Google Gemini API.
+
+These technologies reflect my project experience, not necessarily advanced proficiency.
+
+Do not create artificial percentage-based skill ratings.
+
+Instead, group skills into visually clear technical categories.
+
+Create a separate section for my developing interests:
+
+- Semiconductor technology.
+- Electronics engineering.
+- Hardware-oriented projects.
+- Embedded systems and related engineering fields.
+- Software and hardware integration.
+
+Do not claim practical expertise in tools or technologies that I have not confirmed using.
+
+---
+
+# PART 7 — COMPLETE VISUAL DIRECTION
+
+Create a completely new visual identity.
+
+Do not reuse my previous Royal Blue / White / Deep Red theme.
+
+Choose a sophisticated, attractive, contemporary palette from scratch.
+
+Suggested direction:
+
+- Warm ivory or subtle off-white for architectural surfaces.
+- Deep charcoal or ink for typography.
+- A sophisticated teal or petrol-blue accent.
+- A restrained copper or burnt-orange secondary accent.
+
+You may refine the palette, but maintain a maximum of four coordinated primary colours.
+
+Do not use my previous strict three-colour palette.
+
+Do not use harsh gradients, rainbow colours, excessive shadows, glassmorphism, neon effects, purple-and-black combinations, or random pastel palettes.
+
+## Design characteristics
+
+The website must feel:
+- Architectural.
+- Premium.
+- Editorial.
+- Technical.
+- Cinematic.
+- Minimal but visually rich.
+- Professional.
+- Distinctive.
+
+Use strong typography, deliberate spacing, asymmetrical compositions, visual hierarchy, large imagery, and meaningful transitions.
+
+Typography direction:
+- Use a sophisticated display font such as Space Grotesk, Sora, or a similarly suitable typeface.
+- Pair it with a highly readable body font.
+- Use appropriate font weights and sizes.
+- Avoid excessive uppercase text.
+
+## Strictly avoid generic AI-generated design patterns
+
+Do not use:
+- Generic three-card feature layouts.
+- Bento grids.
+- Emojis as icons.
+- Random Lucide icons everywhere.
+- Fake testimonials.
+- Fake statistics.
+- Fake client logos.
+- Fake pricing tables.
+- Fake product dashboards.
+- Generic terminal windows.
+- Liquid glass.
+- Excessive rounded cards.
+- Drop shadows on every element.
+- Random animated arrows.
+- Sparkle icons.
+- Dot-grid backgrounds.
+- Rainbow gradients.
+- Unnecessary floating elements.
+- Generic AI-generated illustrations.
+- Unnecessary animations on every hover.
+- Unverified claims.
+- Fake project screenshots.
+
+Do not use a generic AI SaaS landing page layout.
+
+The design should look intentionally art-directed by a professional designer.
+
+---
+
+# PART 8 — CINEMATIC SCROLL STORYTELLING
+
+This is the most important creative requirement.
+
+Transform the entire portfolio into an interactive journey through a modern engineering and creative development office.
+
+IMPORTANT:
+
+Do not use my personal photograph.
+
+Do not create AI-generated characters, avatars, faces, or human representations.
+
+Use architecture, virtual camera movement, typography, technical illustrations, environmental graphics, and actual project screenshots.
+
+## SCENE 01 — ENTERING THE OFFICE
+
+Create a cinematic full-screen opening.
+
+Visual composition:
+- Modern architectural office entrance.
+- Glass or wooden office doors.
+- Subtle environmental lighting.
+- My MP logo displayed as the office brand.
+- Large cinematic typography.
+
+Scroll animation choreography:
+
+1. Begin with a full-screen architectural entrance.
+2. Display the MP logo.
+3. As the visitor scrolls, move a virtual camera towards the entrance.
+4. Animate the doors opening.
+5. Reveal the workspace through a smooth clip-path transition.
+6. Move the camera into the interior.
+7. Reveal my name using kinetic typography.
+8. Introduce my ECE student identity.
+9. Reveal my introduction progressively.
+10. Reveal Explore My Projects and Contact Me buttons.
+
+The entrance should be controlled by scroll progress rather than a long automatic animation.
+
+## SCENE 02 — ABOUT WORKSPACE
+
+Transition into a sophisticated developer workstation.
+
+Visual elements:
+- Desk composition.
+- Monitor and technical workspace.
+- Notebook and engineering documents.
+- Minimal environmental graphics.
+- Architectural framing.
+
+Scroll choreography:
+
+1. Desk enters through a layered transition.
+2. Monitor reveals my personal introduction.
+3. Educational background appears.
+4. Problem-solving interests reveal progressively.
+5. Software and electronics interests appear in separate visual areas.
+6. A connecting graphic illustrates my engineering mindset.
+
+Use typography and technical SVG illustrations rather than character animations.
+
+## SCENE 03 — ENGINEERING LAB
+
+Build a visual division between software engineering and electronics engineering.
+
+Software panel enters from the left.
+
+Electronics panel enters from the right.
+
+Both panels meet through a scroll-controlled transition.
+
+Reveal:
+- Programming languages.
+- Frontend development.
+- Backend development.
+- Databases.
+- Development tools.
+- Semiconductor interests.
+- Electronics interests.
+
+Use custom circuit-trace illustrations and technical drawings.
+
+Create a visual relationship between hardware and software.
+
+## SCENE 04 — PROJECT EXHIBITION
+
+This should be the most visually impressive section.
+
+Build a premium interactive exhibition gallery.
+
+Each featured project receives its own large presentation stage.
+
+Desktop experience:
+- Pin the project gallery.
+- Scrolling controls horizontal project transitions.
+- One project becomes the main focus at a time.
+- The previous project moves away.
+- The next project enters through a cinematic reveal.
+- Screenshots scale and reveal through clip-path transitions.
+- Descriptions and technology information appear progressively.
+- Project navigation updates automatically.
+
+Mobile experience:
+- Do not force horizontal pinned scrolling.
+- Use natural vertical project presentations.
+- Preserve image quality and readable text.
+
+Featured project order:
+
+1. Scan & Dine.
+2. CampusPulse.
+3. TaskSync.
+4. E-Commerce Website.
+5. SmartSplit.
+6. Ghost Data Still Exists.
+
+Additional projects:
+
+7. Buy-or-Wait.
+8. CampusFlow.
+9. College DSA Mini Project.
+10. ORCA Marine Intelligence.
+
+Use the actual screenshots I upload.
+
+If I do not supply an image for a project, use a relevant professional image as an illustrative background or a clearly identifiable placeholder.
+
+Never pretend a stock image is a screenshot of my application.
+
+Every project should have:
+- Project title.
+- Short overview.
+- Verified features.
+- Technologies used.
+- Project category.
+- GitHub link where publicly accessible.
+- Live demo link if supplied.
+- Large visual presentation.
+
+Make the project showcase visually dominant.
+
+## SCENE 05 — PROFESSIONAL JOURNEY
+
+Transition into a professional experience wall.
+
+Create a sophisticated architectural timeline.
+
+Scroll animation:
+- Draw the timeline progressively.
+- Reveal the Thiranex internship.
+- Introduce my Full Stack Development Intern position.
+- Reveal verified responsibilities and technologies.
+- Present related work if actual evidence is available.
+
+Keep dates editable until supplied.
+
+## SCENE 06 — ACADEMIC ARCHIVE
+
+Create an editorial academic archive.
+
+Display:
+- SSC — 94%.
+- HSC — 78%.
+- First Year Engineering — 9.61 CGPA / 10.
+- Current Second Year, Fourth Semester status.
+
+Scroll animation:
+- Draw an academic timeline.
+- Reveal milestones sequentially.
+- Animate the numerical achievements.
+- Use elegant document-inspired compositions.
+- Create subtle transitions between academic records.
+
+Do not fabricate dates or marks.
+
+## SCENE 07 — COLLABORATION ROOM
+
+Transition into a minimal, sophisticated meeting and collaboration room.
+
+Scroll choreography:
+
+1. Room gradually reveals.
+2. Large headline appears:
+
+"Have a Problem Worth Solving?"
+
+3. Supporting introduction appears.
+4. Email, LinkedIn and GitHub icons reveal.
+5. Functional contact form appears.
+6. MP logo returns as the final brand signature.
+
+Preserve the actual contact form backend if existing integration details are supplied and verified.
+
+Do not fabricate successful message delivery.
+
+---
+
+# PART 9 — ADDITIONAL CREATIVE ANIMATION IDEAS
+
+Implement these animations where they improve the storytelling.
+
+## 1. Virtual camera movement
+
+Use layered architectural compositions and scroll-controlled scale and perspective.
+
+Create a feeling of moving through connected office spaces.
+
+## 2. Kinetic typography
+
+Use large animated words such as:
+
+BUILD.
+EXPLORE.
+ENGINEER.
+CREATE.
+INNOVATE.
+
+Reveal and transform the typography in response to scroll progress.
+
+## 3. Circuit-line drawing
+
+Create custom SVG circuit paths.
+
+Animate stroke-dasharray and stroke-dashoffset to reveal technical pathways.
+
+## 4. Image mask transitions
+
+Use clip-path and scale animations to reveal project screenshots.
+
+## 5. Chapter-based scroll indicator
+
+Show the current section and chapter number.
+
+Example:
+
+01 / ENTRANCE
+
+02 / ABOUT
+
+03 / ENGINEERING LAB
+
+04 / PROJECTS
+
+05 / EXPERIENCE
+
+06 / EDUCATION
+
+07 / CONTACT
+
+Update the indicator based on the active section.
+
+## 6. Blueprint-to-product transition
+
+Reveal technical SVG drawings and transition into actual project screenshots.
+
+## 7. Layered parallax
+
+Use controlled foreground, middle-ground, and background movement to add depth.
+
+## 8. Project image transitions
+
+Use carefully timed scale, clipping, and horizontal movement to make project screenshots feel like physical exhibition displays.
+
+Do not animate every element.
+
+Every animation must serve a purpose and communicate a transition or introduce meaningful information.
+
+---
+
+# PART 10 — ANIMATION TECHNOLOGY
+
+Use GSAP and ScrollTrigger as the primary animation engine.
+
+Prioritize:
+
+- ScrollTrigger scrub animations.
+- Pinned storytelling sections.
+- Camera-like transitions.
+- Clip-path reveals.
+- SVG path drawing.
+- Layered parallax.
+- Kinetic typography.
+- Horizontal project showcases.
+- Progressive image reveals.
+- Number counters.
+- Chapter indicators.
+- Responsive animation timelines.
+
+Use GSAP matchMedia for breakpoint-specific animation setups.
+
+Use proper cleanup and refresh handling.
+
+Optional:
+- Lenis for smooth scrolling, only if properly synchronized with GSAP.
+- GSAP SplitText if available and licensed.
+- GSAP Flip for layout transitions.
+- Custom SVG illustrations.
+
+Avoid unnecessary animation libraries.
+
+---
+
+# PART 11 — NAVIGATION AND INTERACTION
+
+Create a premium navigation bar.
+
+Top-left:
+My uploaded MP logo.
+
+Navigation:
+- Home.
+- About.
+- Skills.
+- Projects.
+- Experience.
+- Education.
+- Contact.
+
+The navigation should:
+- Remain usable during scrolling.
+- Have a refined active-section indicator.
+- Support smooth section navigation.
+- Work on mobile.
+- Use a clean responsive drawer.
+- Avoid excessive decoration.
+
+Provide clear CTA buttons.
+
+All project links and social links must work.
+
+Use the actual uploaded logo asset, not a recreated approximation.
+
+---
+
+# PART 12 — IMAGE AND ASSET MANAGEMENT
+
+I will upload:
+
+1. MP logo.
+2. Scan & Dine screenshots.
+3. CampusPulse screenshots.
+4. TaskSync screenshots.
+5. E-Commerce screenshots.
+6. SmartSplit screenshots.
+7. Other available project images.
+8. ORCA logo and related images, if needed.
+
+Important asset rules:
+
+- Inspect all uploaded assets before implementation.
+- Identify which project each screenshot belongs to.
+- Preserve image quality and aspect ratios.
+- Use suitable object-fit behaviour.
+- Do not crop important interface elements.
+- Use responsive image sizes.
+- Optimize images for performance.
+- Use actual project images wherever available.
+- Do not use my personal photograph.
+- Do not generate human characters or avatars.
+- Do not create fabricated product interfaces.
+- Use relevant external imagery only as an illustrative fallback when no project screenshot exists.
+
+Organize images in a clean assets directory with meaningful filenames.
+
+---
+
+# PART 13 — RESPONSIVENESS AND PERFORMANCE
+
+The website must be fully responsive.
+
+Verify these viewports:
+
+Desktop:
+1440 × 900.
+
+Tablet:
+820 × 1180.
+
+Mobile:
+390 × 844.
+
+Requirements:
+- No horizontal overflow.
+- No overlapping sections.
+- No broken images.
+- No text clipping.
+- No inaccessible buttons.
+- No broken navigation.
+- No layout jumps.
+- No pinned-section issues.
+- No excessive mobile animation.
+- No unnecessary heavy assets.
+
+Use responsive image loading.
+
+Respect prefers-reduced-motion.
+
+For reduced-motion users:
+- Disable or simplify camera movement.
+- Remove unnecessary pinned experiences.
+- Use accessible non-animated section transitions.
+- Keep every section and interaction available.
+
+Ensure dynamic viewport resizing works without requiring a page reload.
+
+---
+
+# PART 14 — CODE QUALITY AND IMPLEMENTATION
+
+Build a complete working website, not a static visual mockup.
+
+Preferred implementation:
+- React.
+- TypeScript.
+- Vite.
+- Modern CSS.
+- GSAP.
+- ScrollTrigger.
+
+If the current Google AI Studio environment uses a different existing stack, inspect it before choosing whether to migrate.
+
+Use a maintainable component structure.
+
+Suggested components:
+
+- Navbar.
+- OfficeEntrance.
+- AboutWorkspace.
+- EngineeringLab.
+- SkillsSection.
+- ProjectExhibition.
+- ProjectPresentation.
+- ExperienceTimeline.
+- AcademicArchive.
+- CollaborationRoom.
+- ContactForm.
+- Footer.
+
+Keep animation logic organized.
+
+Avoid putting all logic into one large script.
+
+Keep project data in a structured data file or object so that projects can be updated easily.
+
+Keep all personal details editable.
+
+Do not remove working backend integrations without a valid reason.
+
+Do not expose API keys, credentials, environment secrets, or private repository information.
+
+---
+
+# PART 15 — SEO AND PROFESSIONAL FINISH
+
+Implement:
+
+- Meaningful page title.
+- Meta description.
+- Open Graph metadata.
+- Favicon using my MP logo.
+- Semantic HTML.
+- Accessible headings.
+- Descriptive image alt text.
+- Keyboard-accessible navigation.
+- Working external links.
+- Proper link labels.
+- Appropriate loading performance.
+- A professional footer.
+- Privacy information where applicable.
+
+Do not use fake testimonials or fake client endorsements.
+
+Do not create fake statistics.
+
+Do not make unsupported claims.
+
+---
+
+# PART 16 — FINAL QUALITY ASSURANCE
+
+After implementation, thoroughly test the website.
+
+Verify:
+
+1. Every section displays correctly.
+2. Every project screenshot loads.
+3. All project descriptions are accurate.
+4. GitHub links point to the correct repositories.
+5. Private repositories are not falsely presented as public.
+6. LinkedIn opens correctly.
+7. Email opens the correct mail client.
+8. GitHub profile opens correctly.
+9. Contact form validation works.
+10. Existing backend integration works if supplied.
+11. Desktop animations work correctly.
+12. Tablet layouts work correctly.
+13. Mobile scrolling works naturally.
+14. Pinned sections release correctly.
+15. ScrollTrigger refresh works after resizing.
+16. No horizontal overflow occurs.
+17. No console errors remain.
+18. Reduced-motion support works.
+19. No personal photographs or AI characters are present.
+20. The visual identity is completely new and does not reuse my previous portfolio theme.
+
+Do not claim tests passed unless they were actually executed.
+
+---
+
+# FINAL CREATIVE DIRECTION
+
+I do not want a normal developer portfolio.
+
+I want a cinematic, interactive, premium portfolio that makes visitors curious to explore every section.
+
+The experience should feel like:
+
+ENTERING AN OFFICE → EXPLORING A WORKSPACE → DISCOVERING AN ENGINEERING LAB → EXPLORING REAL PROJECTS → VIEWING PROFESSIONAL EXPERIENCE → DISCOVERING ACADEMIC ACHIEVEMENTS → ENTERING A COLLABORATION ROOM.
+
+The project exhibition must be the visual centerpiece.
+
+My real work, academic journey, internship, and engineering interests must be the foundation of the entire experience.
+
+Use architectural storytelling, beautiful typography, purposeful scroll animations, custom technical graphics, and real project screenshots.
+
+Make it look professionally art-directed, distinctive, fast, responsive, and memorable.
+
+MOST IMPORTANT:
+
+BUILD THE COMPLETE WEBSITE.
+
+Do not stop after creating a design concept, wireframe, or homepage.
+
+Implement all seven sections, connect the animations, use the supplied assets, test the website, and fix the issues before declaring the project complete.
